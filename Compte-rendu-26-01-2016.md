@@ -1,6 +1,6 @@
 -TERMINER
 
-Team: Kévin valentin: Configuration de la base de donnée et paramètrage. Configuration du serveur de test BDD afin qu'il puisse se connecter sur la base de donnée test. Installation du serveur de base donnée avec phppgadmin.
+Team: Kévin valentin: Configuration du serveur de test BDD afin qu'il puisse se connecter sur la base de donnée test. Installation du serveur de base donnée avec phppgadmin.
 
 Team: Jimmy, Mael, Justine: Test et découverte grace a la formation du logiciel de versionning GITHUB (modification de fichier ou ajout de fichier dans un commit)
 
